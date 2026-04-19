@@ -1,0 +1,80 @@
+﻿/**
+*	Name:			Yekan New Face Fonts
+*	Version:		1.0
+*	Author:			Babak Mehraban (babakmehraban.ir)
+*	Created on:		Nove 2022
+*	Updated on:		Nove 2022
+*	Vendor:			http://babakmehraban.ir
+*	Copyright:		Commercial/Proprietary Software	
+**/
+@font-face {
+	font-family: 'Yekan-NewFace-D1';
+	font-style: normal;
+	font-weight: 100;
+	src: url('Fonts/eot/YekanNewFaceD1-Thin.eot');
+    src: url('Fonts/eot/YekanNewFaceD1-Thin.eot?#iefix') format('embedded-opentype'),
+	src: url('Fonts/woff/YekanNewFaceD1-Thin.woff') format('woff'),   
+	url('Fonts/woff2/YekanNewFaceD1-Thin.woff2') format('woff2'),
+    url('Fonts/ttf/YekanNewFaceD1-Thin.ttf') format('truetype'),
+    url('Fonts/svg/YekanNewFaceD1-Thin.svg#ABank') format('svg');	
+}
+
+@font-face {
+	font-family: 'Yekan-NewFace-D1';
+	font-style: normal;
+	font-weight: 200;
+	src: url('Fonts/eot/YekanNewFaceD1-Light.eot');
+    src: url('Fonts/eot/YekanNewFaceD1-Light.eot?#iefix') format('embedded-opentype'),
+	src: url('Fonts/woff/YekanNewFaceD1-Light.woff') format('woff'),   
+	url('Fonts/woff2/YekanNewFaceD1-Light.woff2') format('woff2'),
+    url('Fonts/ttf/YekanNewFaceD1-Light.ttf') format('truetype'),
+    url('Fonts/svg/YekanNewFaceD1-Light.svg#ABank') format('svg');	
+}
+
+@font-face {
+	font-family: 'Yekan-NewFace-D1';
+	font-style: normal;
+	font-weight: 300;
+	src: url('Fonts/eot/YekanNewFaceD1-Regular.eot');
+    src: url('Fonts/eot/YekanNewFaceD1-Regular.eot?#iefix') format('embedded-opentype'),
+	src: url('Fonts/woff/YekanNewFaceD1-Regular.woff') format('woff'),   
+	url('Fonts/woff2/YekanNewFaceD1-Regular.woff2') format('woff2'),
+    url('Fonts/ttf/YekanNewFaceD1-Regular.ttf') format('truetype'),
+    url('Fonts/svg/YekanNewFaceD1-Regular.svg#ABank') format('svg');	
+}
+
+@font-face {
+	font-family: 'Yekan-NewFace-D1';
+	font-style: normal;
+	font-weight: 400;
+	src: url('Fonts/eot/YekanNewFaceD1-Medium.eot');
+    src: url('Fonts/eot/YekanNewFaceD1-Medium.eot?#iefix') format('embedded-opentype'),
+	src: url('Fonts/woff/YekanNewFaceD1-Medium.woff') format('woff'),   
+	url('Fonts/woff2/YekanNewFaceD1-Medium.woff2') format('woff2'),
+    url('Fonts/ttf/YekanNewFaceD1-Medium.ttf') format('truetype'),
+    url('Fonts/svg/YekanNewFaceD1-Medium.svg#ABank') format('svg');	
+}
+
+@font-face {
+	font-family: 'Yekan-NewFace-D1';
+	font-style: normal;
+	font-weight: 500;
+	src: url('Fonts/eot/YekanNewFaceD1-Bold.eot');
+    src: url('Fonts/eot/YekanNewFaceD1-Bold.eot?#iefix') format('embedded-opentype'),
+	src: url('Fonts/woff/YekanNewFaceD1-Bold.woff') format('woff'),   
+	url('Fonts/woff2/YekanNewFaceD1-Bold.woff2') format('woff2'),
+    url('Fonts/ttf/YekanNewFaceD1-Bold.ttf') format('truetype'),
+    url('Fonts/svg/YekanNewFaceD1-Bold.svg#ABank') format('svg');	
+}
+
+@font-face {
+	font-family: 'Yekan-NewFace-D1';
+	font-style: normal;
+	font-weight: 600;
+	src: url('Fonts/eot/YekanNewFaceD1-Black.eot');
+    src: url('Fonts/eot/YekanNewFaceD1-Black.eot?#iefix') format('embedded-opentype'),
+	src: url('Fonts/woff/YekanNewFaceD1-Black.woff') format('woff'),   
+	url('Fonts/woff2/YekanNewFaceD1-Black.woff2') format('woff2'),
+    url('Fonts/ttf/YekanNewFaceD1-Black.ttf') format('truetype'),
+    url('Fonts/svg/YekanNewFaceD1-Black.svg#ABank') format('svg');	
+}
